@@ -1,0 +1,71 @@
+{
+  "_about": "Move recipes. Each is merged over 'base'. Distances are in output pixels (1080x1920 frame), times in seconds. See references/move-recipes.md.",
+  "base": {
+    "dur": 6.0,
+    "loop": false,
+    "push": 0.0,
+    "pushEase": "settle",
+    "depthPush": 0.0,
+    "drift": [0, 0],
+    "float": { "amp": 0, "breath": 0, "cycles": 1 },
+    "sweep": null,
+    "reveal": { "at": 0.62, "len": 1.3, "rise": 22, "hideAtEnd": false },
+    "dust": { "count": 0, "bokeh": 0, "warm": [255, 226, 180] },
+    "grain": 0.045,
+    "vignette": 0.30,
+    "shadow": 0.0,
+    "extension": { "blur": 40, "dim": 0.22 }
+  },
+  "push": {
+    "_does": "one big subject: slow push-in, near layers grow a little faster, subject breathes, one soft light sweep, a few motes",
+    "dur": 6.0,
+    "push": 0.075,
+    "depthPush": 0.045,
+    "drift": [0, -6],
+    "float": { "amp": 5, "breath": 0.006, "cycles": 1 },
+    "sweep": { "start": 1.5, "end": 4.6, "angle": 24, "width": 0.30, "strength": 0.13, "subject": 0.20 },
+    "dust": { "count": 34, "bokeh": 4, "warm": [255, 226, 180] },
+    "shadow": 0.0
+  },
+  "parallax": {
+    "_does": "scene with depth: a slow sideways glide, far layers lag and near layers lead, loops cleanly",
+    "dur": 7.0,
+    "loop": true,
+    "push": 0.03,
+    "pushEase": "loop",
+    "depthPush": 0.02,
+    "drift": [52, 8],
+    "float": { "amp": 4, "breath": 0.004, "cycles": 1 },
+    "sweep": { "start": 2.0, "end": 5.4, "angle": 24, "width": 0.34, "strength": 0.10, "subject": 0.16 },
+    "dust": { "count": 40, "bokeh": 5, "warm": [255, 226, 180] },
+    "shadow": 0.14
+  },
+  "depth": {
+    "_does": "depth push-in: layers scale at clearly different rates, the scene opens up around the subject",
+    "dur": 6.5,
+    "push": 0.05,
+    "depthPush": 0.11,
+    "drift": [0, -10],
+    "float": { "amp": 3, "breath": 0.004, "cycles": 1 },
+    "sweep": { "start": 2.2, "end": 5.2, "angle": 20, "width": 0.3, "strength": 0.10, "subject": 0.16 },
+    "dust": { "count": 30, "bokeh": 4, "warm": [255, 226, 180] },
+    "shadow": 0.14
+  },
+  "float": {
+    "_does": "quiet loop: subject floats and breathes, almost still camera",
+    "dur": 6.0,
+    "loop": true,
+    "push": 0.015,
+    "pushEase": "loop",
+    "float": { "amp": 9, "breath": 0.01, "cycles": 1 },
+    "dust": { "count": 30, "bokeh": 3, "warm": [255, 226, 180] }
+  },
+  "sweep": {
+    "_does": "a soft diagonal ray crosses once, brighter on the subject; tiny push",
+    "dur": 5.0,
+    "push": 0.03,
+    "depthPush": 0.02,
+    "sweep": { "start": 0.8, "end": 4.0, "angle": 26, "width": 0.36, "strength": 0.18, "subject": 0.26 },
+    "dust": { "count": 26, "bokeh": 3, "warm": [255, 226, 180] }
+  }
+}

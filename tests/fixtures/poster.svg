@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="675" viewBox="0 0 540 675">
+<!-- A small layered poster drawn by hand for the tests (no outside pictures). -->
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2a44"/><stop offset="1" stop-color="#e9a46a"/></linearGradient></defs>
+<g id="background"><rect width="540" height="675" fill="url(#sky)"/><circle cx="270" cy="400" r="150" fill="#ffd59a" opacity="0.55"/></g>
+<g id="hills"><path d="M0 520 Q140 430 270 500 T540 470 V675 H0 Z" fill="#3b2f4a"/></g>
+<g id="lantern"><rect x="240" y="300" width="60" height="90" rx="12" fill="#f6c453"/><rect x="262" y="280" width="16" height="22" fill="#5a3e2b"/></g>
+<g id="title_text"><text x="270" y="120" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#fff4e0" text-anchor="middle">NIGHT MARKET</text>
+<text x="270" y="170" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#fff4e0" text-anchor="middle">SATURDAY 7 PM</text></g>
+</svg>

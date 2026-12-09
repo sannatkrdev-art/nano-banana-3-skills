@@ -1,0 +1,13 @@
+{
+  "name": "nano-banana-3-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude Code skill: Nano Banana 3 for art direction, retouching, layouts, product shots and motion; splits a picture into layers and animates them into a 9:16 clip. Headless Chrome draws the frames.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "sh scripts/test.sh" },
+  "dependencies": {
+    "puppeteer-core": "25.19.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "_about": "Template for another host that serves Nano Banana 3 with fal-style bodies. Copy to ~/.config/nano-banana-3/custom.json (outside this repo) and change every value. Never put the key itself in this file.",
+ "base_url": "https://api.example.com/v1/",
+ "key_env": "MYHOST_KEY",
+ "auth_header": "Authorization",
+ "auth_prefix": "Bearer ",
+ "mode": "sync",
+ "endpoints": {
+  "generate": "nano-banana-3",
+  "edit": "nano-banana-3/edit",
+  "split": "nano-banana-3/layer-decomposition"
+ },
+ "cost_usd": {
+  "generate": [0.04, 0.06]
+ }
+}

@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+.work/
+out/
+renders/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.env
+cost_log.csv
+ledger.csv
+# big videos: only the small example clips are kept
+*.mp4
+!examples/**/*_540.mp4
+*.mov

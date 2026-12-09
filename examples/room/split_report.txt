@@ -1,0 +1,10 @@
+mode: decompose, canvas 832x1248, 4 layers
+background = returned layer #3 of 4 (last); foreground order kept as returned.
+keep-original-pixels: colour comes from your photo; the model is used for the masks and for the filled area behind the subjects only (tone-matched to the photo around it).
+saved model layers: layers are a fresh render by the model: small details can be redrawn and faces can drift (see the recompose check).
+   0 background   background depth 0.00  box x0 y0 832x1248  covers 100.0%
+   1 sofa         subject    depth 0.62  box x5 y537 592x225  covers 10.5%
+   2 coffee table prop       depth 0.80  box x151 y630 314x283  covers 3.0%
+   3 potted palm  prop       depth 0.92  box x539 y400 165x325  covers 2.2%
+hole behind the subjects: 13.6% of the canvas; fill texture 0.60 of the surroundings -> confidence 0.47 (fair). Motion travel is clamped from this.
+recompose check: layers stacked back vs the original: mean difference 0.6 / 255.

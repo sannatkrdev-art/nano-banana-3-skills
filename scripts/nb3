@@ -1,0 +1,31 @@
+#!/bin/bash
+# nano-banana-3 command line. Python: $NB3_PY, else <skill>/.venv/bin/python, else python3.
+#   nb3 provider list|show|set ...                                         (scripts/nb3.py)
+#   nb3 generate|edit|multiref|depth|normals|svg|upscale ...                (scripts/nb3.py, paid, gated)
+#   nb3 split   <picture> -o <dir> [--mode local|decompose|svg] [...]      (scripts/split.py)
+#   nb3 animate <dir> [--recipe auto|push|parallax|depth|float|sweep] [...] (scripts/animate.mjs)
+#   nb3 proof   <dir> [--compare-only] [...]                                (scripts/proof.mjs)
+#   nb3 review  <clip.mp4> [times ...]                                      (contact sheet to look at)
+#   nb3 run     <picture> <dir> [split options]   split (free local mode unless you pass --mode), animate, compare, review
+set -e
+SKILL="$(cd "$(dirname "$0")/.." && pwd)"
+PY="${NB3_PY:-}"
+[ -z "$PY" ] && [ -x "$SKILL/.venv/bin/python" ] && PY="$SKILL/.venv/bin/python"
+[ -z "$PY" ] && PY="$(command -v python3)"
+cmd="$1"; shift || true
+case "$cmd" in
+  provider|generate|edit|multiref|depth|normals|svg|upscale) exec "$PY" "$SKILL/scripts/nb3.py" "$cmd" "$@" ;;
+  help|-h|--help) exec "$PY" "$SKILL/scripts/nb3.py" --help ;;
+  split)   exec "$PY" "$SKILL/scripts/split.py" "$@" ;;
+  animate) exec node "$SKILL/scripts/animate.mjs" "$@" ;;
+  proof)   exec node "$SKILL/scripts/proof.mjs" "$@" ;;
+  review)  exec "$SKILL/scripts/review_sheet.sh" "$@" ;;
+  run)
+    pic="$1"; dir="$2"; shift 2
+    case " $* " in *" --mode "*|*" --layers "*|*" --model-layers "*) ;; *) set -- --mode local "$@" ;; esac
+    "$PY" "$SKILL/scripts/split.py" "$pic" -o "$dir" "$@"
+    node "$SKILL/scripts/animate.mjs" "$dir"
+    node "$SKILL/scripts/proof.mjs" "$dir" --compare-only
+    "$SKILL/scripts/review_sheet.sh" "$dir/animated.mp4" ;;
+  *) sed -n 2,10p "$0"; exit 1 ;;
+esac
