@@ -35,7 +35,7 @@ stacked back, differ from the source by 5.0 / 255 on average: close, but not the
   only the text and groups were live.
 - **Relight from normals has no cast shadows.** It shades surfaces; it does not throw shadows.
 - **A good result can take a couple of tries.** The Hindi poster needed a second call. Budget double.
-- **Real cost per picture** (fal, 1K unless noted): picture ₹3.8-5, edit ₹4.4-7.7, 4-layer split ₹18.5-22,
+- **Real cost per picture** (fal, 1K unless noted): picture ₹3.8-5, edit ₹4.4-7.7, 4-layer split ₹17.5-22,
   5-layer split ₹22-24, depth map ₹11.8 (2K ₹14.6), layered SVG ₹9-14, 8K picture ₹37.4.
 - **The free local mode is a smudge behind the subject**, not a real background, and works on real photos with
   a clear subject only (Apple Vision found nothing in the AI-made room picture in `examples/room`).

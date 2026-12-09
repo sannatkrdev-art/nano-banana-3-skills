@@ -23,7 +23,8 @@ Summary of real costs (1K unless noted):
 
 | Job | Endpoint | Real cost | Time |
 |---|---|---|---|
-| Split into 4 layers | layer-decomposition | ₹18.5-22 | 61-73 s |
+| Split into 4 layers | layer-decomposition | ₹17.5-22 | 50-73 s |
+| Split into 4 layers, run from this skill's own code (2026-12-09) | layer-decomposition | ₹17.5 ($0.195) | 50 s |
 | Split into 5 layers | layer-decomposition | ₹21.8-24.4 | 64-93 s |
 | Layered SVG poster | svg-layering | ₹9.1-14.2 | 55-65 s |
 | Text to picture | nano-banana-3 | ₹3.8-5.0 (2K ₹6.0, 8K ₹37.4) | 13-19 s (8K 44 s) |

@@ -15,7 +15,7 @@ At the start of every job, and again when the user changes the goal halfway.
 4. **Whose pictures are these?** Only the user's own pictures, or ones they have the rights to. No real person
    other than the user without that person's consent. No children who are not the user's own family.
 5. **Budget per picture and in all.** Say the real numbers (from `references/prompts.md`): a 1K picture about
-   ₹4-5, an edit ₹4-8, a 4-5 layer split ₹18-24, a depth map ₹12-15, an 8K picture about ₹37 (fal, Dec 2026).
+   ₹4-5, an edit ₹4-8, a 4-5 layer split ₹17.5-24, a depth map ₹12-15, an 8K picture about ₹37 (fal, Dec 2026).
    Say that a good result can take two tries, so plan for double.
 6. **Which provider and key?** If `scripts/nb3 provider show` says nothing is set up, ask: Google Gemini API,
    fal.ai, or another host. Never ask for the key in chat. The user puts it in an environment variable or a

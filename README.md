@@ -18,15 +18,15 @@ offline mode (macOS) splits real photos without any key.
 - **Faces need a check.** Any face that goes through the model can drift. Compare it with the original before
   you post. Use only your own photos, or ones you have the rights to, and never other real people without
   their consent.
-- **Real cost per picture** (fal, measured in December 2026, ₹90 per $): split into 4-5 layers ₹18-24
-  (61-93 s); a 1K picture ₹4-5; an edit ₹4-8; a depth map ₹12-15; a layered SVG poster ₹9-14; one 8K picture
+- **Real cost per picture** (fal, measured in December 2026, ₹90 per $): split into 4-5 layers ₹17.5-24
+  (50-93 s); a 1K picture ₹4-5; an edit ₹4-8; a depth map ₹12-15; a layered SVG poster ₹9-14; one 8K picture
   ₹37. Every paid call shows the cost first and waits for your yes.
 - **A good result can take a couple of tries.** Budget about double.
 - **The free local mode is for real photos only.** It uses Apple Vision (macOS only) to lift the person or the
   main subject, and fills the hole behind it with a soft smudge, not a real background. It often finds nothing
   in illustrations or AI-made pictures.
 - **The Gemini path is untested live.** It was written from Google's docs and has never been run. The fal path
-  uses request shapes that were run live. The `custom` provider is a template.
+  uses request shapes that were run live, and its split was run live from this code once (see below). The `custom` provider is a template.
 - **Colour by hex is close, not exact** (ΔE 2.3 in our test). Measure it before you promise it.
 - It is 2.5D, not real 3D. Big moves break the illusion, so the moves are small on purpose.
 
@@ -135,9 +135,11 @@ to check, the usual failure. Anything not tested is marked "unproven".
 
 ## What is not tested
 
-- No live paid call was made while building this version. The fal request shapes are copies of calls that
-  were run in December 2026; the fal client code here is tested against mocked answers shaped like those real
-  results.
+- One live paid call has been made from this code: a fal `split` on 2026-12-09 (1K, 4 layers: background,
+  sofa, coffee table, potted palm). It took 50 s and cost $0.195 (about ₹17.5, from fal's billing header).
+  The background came back as the last layer and was found as the fully opaque one; the layers stacked back
+  onto the original with a mean difference of 0.6 / 255. The other fal features use request shapes copied
+  from calls run in December 2026, and their client code is tested only against mocked answers.
 - The Gemini provider has never been run.
 - fal `upscale`, and fal `svg` with your picture as input, have never been run.
 - The `custom` provider has never been run against a real host.
